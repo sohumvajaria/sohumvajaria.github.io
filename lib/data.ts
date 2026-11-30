@@ -187,7 +187,7 @@ export const projects: Project[] = [
     kind: "Hardware · Competition",
     cat: "hardware",
     status: { label: "Built" },
-    body: "A maze-solving robot with IR sensing and an OLED readout, built on an ESP32.",
+    body: "A physical maze game modeled on Snake, built on an ESP32 with IR sensing and an OLED readout.",
     stack: ["ESP32", "IR sensors", "OLED"],
     media: [{ src: "/projects/mamba-maze.webp", alt: "3D-printed Mamba Maze parts with IR sensor modules, an ESP32, and stepper motors on the workbench" }],
   },
