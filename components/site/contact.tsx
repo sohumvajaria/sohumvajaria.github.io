@@ -19,12 +19,13 @@ export function Contact() {
   return (
     <section id="contact" className="mx-auto max-w-5xl px-6 pt-24 pb-16 text-center">
       <BlurFade inView>
-        <div className="mb-3 font-mono text-xs tracking-[0.18em] text-sage uppercase">05 — Contact</div>
+        <div className="mb-3 font-mono text-xs tracking-[0.18em] text-sage uppercase">05 · Contact</div>
         <h2 className="font-serif text-5xl leading-[1.05] font-light tracking-tight sm:text-7xl">
-          Let&apos;s build <em className="text-sage">something real.</em>
+          Interested in my work? <em className="text-sage">Get in touch.</em>
         </h2>
         <p className="mx-auto mt-6 max-w-md text-muted-foreground">
-          Open to internships, research positions, and hard engineering problems. I reply fast.
+          I&apos;m open to research positions, internships, and hard engineering problems. Email is the best way to
+          reach me.
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           <SolidButton onClick={copy}>

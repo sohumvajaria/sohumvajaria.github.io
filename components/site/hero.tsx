@@ -26,7 +26,7 @@ export function Hero() {
       <BlurFade delay={0.05}>
         <div className="mb-8 inline-flex items-center gap-2.5 rounded-full border border-border border border-border bg-card px-4 py-1.5 text-[13px] text-muted-foreground">
           <span className="size-1.5 rounded-full bg-sage" />
-          NCSSM · Cary, NC · Open to internships and research
+          NCSSM · Cary, NC · Open to research and internships
         </div>
       </BlurFade>
 
@@ -43,7 +43,7 @@ export function Hero() {
         <p className="mt-8 font-mono text-base text-muted-foreground sm:text-lg">
           I build{" "}
           <TypingAnimation
-            words={["circuit boards.", "firmware.", "robots.", "apps people use.", "things that help."]}
+            words={["measurement systems.", "circuit boards.", "firmware.", "robots.", "apps people use."]}
             loop
             className="text-foreground"
           />
@@ -79,7 +79,7 @@ export function Hero() {
       </BlurFade>
 
       <div className="absolute bottom-8 font-mono text-[10px] tracking-[0.2em] text-muted-foreground/70 uppercase">
-        FIG. 01 — Introduction
+        FIG. 01 · Introduction
       </div>
     </section>
   );

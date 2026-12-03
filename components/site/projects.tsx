@@ -7,7 +7,7 @@ import { projects, type Media, type Project } from "@/lib/data";
 import { cn } from "@/lib/utils";
 import { SectionHead, Tag } from "./section";
 
-const filters = ["all", "hardware", "software"] as const;
+const filters = ["all", "research", "hardware", "software"] as const;
 
 function Status({ s }: { s: NonNullable<Project["status"]> }) {
   return (
@@ -92,8 +92,8 @@ export function Projects() {
       <SectionHead
         n="03"
         label="Projects"
-        title="Selected work."
-        sub="Boards and firmware on one side, apps people actually use on the other."
+        title="Research and selected work."
+        sub="Research first, then the hardware and software I build."
       />
       <BlurFade inView className="mb-8 inline-flex gap-1 rounded-full border border-border bg-card p-1">
         {filters.map((f) => (

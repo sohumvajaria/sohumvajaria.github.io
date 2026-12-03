@@ -1,40 +1,39 @@
 import { BlurFade } from "@/components/ui/blur-fade";
-import { NumberTicker } from "@/components/ui/number-ticker";
-import { awards, projects, toolkit } from "@/lib/data";
+import { toolkit } from "@/lib/data";
 import { SectionHead, Tag } from "./section";
 
+const highlights = [
+  { label: "SNCURS", text: "Presented my diamond heat spreader model." },
+  { label: "Bowman-Brockman Endowment", text: "Funded to build a low-cost 3D ultrasound imager." },
+  { label: "NCSSM R Comp", text: "Accepted to Research in Computational Science." },
+];
+
 export function About() {
-  const nationalFinishes = awards.filter((a) => !["Top 100", "Submitted"].includes(a.place)).length;
-  const stats = [
-    { value: projects.length, label: "Projects built" },
-    { value: nationalFinishes, label: "National-level finishes" },
-    { value: 50, label: "Concepts evaluated for Tremora", suffix: "+" },
-  ];
   return (
     <section id="about" className="mx-auto max-w-5xl px-6 py-20">
-      <SectionHead n="01" label="About" title="A builder who likes both sides of the stack." />
+      <SectionHead n="01" label="About" title="I build instruments and test them against known values." />
       <div className="grid gap-10 md:grid-cols-[1.4fr_1fr]">
         <BlurFade inView delay={0.05} className="space-y-5 text-[17px] leading-relaxed text-muted-foreground">
           <p>
             I&apos;m a junior at the <span className="text-foreground">North Carolina School of Science and Mathematics</span>,
-            on campus this year, and co-founder of <span className="text-foreground">Tremora</span>, a wearable Parkinson&apos;s
-            tremor tracker.
+            and I plan to study electrical engineering with a biomedical focus.
           </p>
           <p>
-            I design PCBs in KiCad, write firmware for ESP32s, and model enclosures in Onshape. When I&apos;m waiting on
-            parts to arrive, I ship web and iOS apps, and several of them are live. I&apos;m most interested in embedded
-            systems, computer vision and biomedical devices.
+            I have two research projects going. For a self-directed study at Kara Labs, I wrote a finite difference
+            model of diamond in copper heat spreaders and presented it at SNCURS. For my Bowman-Brockman grant, I am
+            building a low-cost 3D ultrasound imager, and the head of a Duke ultrasound lab reviewed the design.
           </p>
-          <p>This year: Calculus, Chemistry, Physics, CS and Robotics, plus building Oreo, an AI companion quadruped.</p>
+          <p>
+            Both follow one habit: I build the measurement setup first and check it against a known value before I trust
+            its output. I did the same with my soldering gantry, which I validated over 30 end-to-end runs.
+          </p>
+          <p>Outside research, I build hardware and ship software, and all of it is listed below.</p>
         </BlurFade>
-        <BlurFade inView delay={0.15} className="grid grid-cols-3 gap-4 md:grid-cols-1">
-          {stats.map((s) => (
-            <div key={s.label} className="rounded-2xl p-5 border border-border bg-card">
-              <div className="font-serif text-4xl font-light">
-                <NumberTicker value={s.value} />
-                {s.suffix}
-              </div>
-              <div className="mt-1 text-xs text-muted-foreground">{s.label}</div>
+        <BlurFade inView delay={0.15} className="grid gap-4">
+          {highlights.map((h) => (
+            <div key={h.label} className="rounded-2xl border border-border bg-card p-5">
+              <div className="font-serif text-xl">{h.label}</div>
+              <div className="mt-1 text-sm text-muted-foreground">{h.text}</div>
             </div>
           ))}
         </BlurFade>

@@ -7,9 +7,9 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const jetbrains = JetBrains_Mono({ variable: "--font-jetbrains", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Sohum Vajaria · Hardware + Software",
+  title: "Sohum Vajaria · Engineering and research",
   description:
-    "Sohum Vajaria. NCSSM junior, co-founder of Tremora. PCB design, embedded systems, and shipped software.",
+    "Sohum Vajaria. NCSSM junior working on thermal modeling and low-cost medical imaging. PCB design, embedded systems, and shipped software.",
 };
 
 // Runs before paint so there is no light/dark flash.

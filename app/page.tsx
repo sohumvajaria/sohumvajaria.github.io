@@ -22,7 +22,7 @@ export default function Home() {
         <Contact />
       </main>
       <footer className="pb-12 text-center text-xs text-muted-foreground/70">
-        Sohum Vajaria · Cary, NC · Updated November 2026
+        Sohum Vajaria · Cary, NC · Updated December 2026
       </footer>
       <Sprite />
     </>

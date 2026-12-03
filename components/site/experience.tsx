@@ -5,7 +5,7 @@ import { SectionHead, Tag } from "./section";
 export function Experience() {
   return (
     <section id="experience" className="mx-auto max-w-5xl px-6 py-20">
-      <SectionHead n="02" label="Experience" title="Where I've worked." />
+      <SectionHead n="02" label="Experience" title="Work and leadership." />
       <div className="relative space-y-4 border-l border-border pl-8">
         {experience.map((e, i) => (
           <BlurFade inView delay={0.05 * i} key={e.org + e.role}>
