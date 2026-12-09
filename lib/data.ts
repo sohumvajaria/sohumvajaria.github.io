@@ -270,6 +270,7 @@ export const awards = [
   { place: "8th", name: "IIT Invitational Science Bowl", scope: "National invitational" },
   { place: "4th to 5th", name: "Science Olympiad", scope: "Varsity states: Remote Sensing, Designer Genes, Engineering CAD" },
   { place: "2nd", name: "NorthSouth Essay Writing", scope: "State" },
+  { place: "Winner", name: "Congressional App Challenge", scope: "Congressional district" },
   { place: "2nd", name: "DECA", scope: "State, with 1st at districts" },
   { place: "Impact", name: "FTC Impact Award", scope: "FIRST Tech Challenge team" },
 ];
