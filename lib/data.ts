@@ -126,7 +126,7 @@ export const projects: Project[] = [
     kind: "Software · Civic",
     cat: "software",
     status: { label: "Live", tone: "live" },
-    body: "A statewide food access tool mapping benefit locations across North Carolina so families find resources near them without digging through agency sites. Submitted to the Congressional App Challenge under Rep. Alma Adams.",
+    body: "A statewide food access tool mapping benefit locations across North Carolina so families find resources near them without digging through agency sites. Won the Congressional App Challenge for North Carolina's 12th District.",
     stack: ["Maps", "Public data"],
     href: "https://provide-nc.org/",
     media: [
@@ -270,7 +270,7 @@ export const awards = [
   { place: "8th", name: "IIT Invitational Science Bowl", scope: "National invitational" },
   { place: "4th to 5th", name: "Science Olympiad", scope: "Varsity states: Remote Sensing, Designer Genes, Engineering CAD" },
   { place: "2nd", name: "NorthSouth Essay Writing", scope: "State" },
-  { place: "Winner", name: "Congressional App Challenge", scope: "Congressional district" },
+  { place: "Winner", name: "Congressional App Challenge", scope: "North Carolina 12th Congressional District" },
   { place: "2nd", name: "DECA", scope: "State, with 1st at districts" },
   { place: "Impact", name: "FTC Impact Award", scope: "FIRST Tech Challenge team" },
 ];
